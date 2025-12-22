@@ -7,12 +7,16 @@ import LoginCompo, {
 import ToDo from "./components/todo_compo";
 import Variable from "./components/variable_compo";
 import EventFuncation from "./components/event_funcation_compo";
+import State from "./components/state_compo";
+import UserToggle from "./components/user_toggle_compo";
 
 function App() {
   return (
     <div>
+      <State />
+      <UserToggle />
       {/* <Variable /> */}
-      <EventFuncation />
+      {/* <EventFuncation /> */}
       {/* <LoginCompo /> */}
       {/* <Profile />
       <Setting /> */}
